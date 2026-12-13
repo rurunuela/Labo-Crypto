@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<playground version='6.0' target-platform='macos' display-mode='rendered'>
+    <pages>
+        <page name='Sommaire'/>
+        <page name='M1-1 Hasard'/>
+        <page name='M1-2 Chiffrer'/>
+        <page name='M1-3 Hacher'/>
+        <page name='M1-4 Signer'/>
+        <page name='M1-5 Echanger'/>
+        <page name='M1-6 Cles publiques'/>
+        <page name='M2-1 Signatures deterministes'/>
+        <page name='M2-2 Nonce reutilise PS3'/>
+        <page name='M2-3 Meme MD5'/>
+        <page name='M2-4 Le CRC ne protege pas'/>
+        <page name='M2-5 Effet avalanche'/>
+        <page name='M3-1 Les modes ECB CBC CTR'/>
+        <page name='M3-2 GCM a bas niveau'/>
+        <page name='M3-3 Nonce GCM reutilise'/>
+        <page name='M3-4 ChaChaPoly'/>
+        <page name='M3-5 Mot de passe vers cle'/>
+        <page name='M4-1 X25519 HKDF AES-GCM'/>
+        <page name='M4-2 Hybride RSA en un appel'/>
+        <page name='M4-3 ECIES P-256'/>
+        <page name='M4-4 HPKE'/>
+        <page name='M5-1 La cle et son enveloppe'/>
+        <page name='M5-2 Lire un certificat'/>
+        <page name='M5-3 Chaine de confiance'/>
+        <page name='M6-1 ML-KEM'/>
+        <page name='M6-2 Hybride X25519 ML-KEM'/>
+        <page name='M6-3 ML-DSA'/>
+    </pages>
+</playground>
